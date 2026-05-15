@@ -29,4 +29,4 @@ cd download-api
 npm install
 
 # 4. Start the local development server
-npm start
+node index.js
